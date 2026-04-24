@@ -1,0 +1,109 @@
+
+PROJECT: Anomaly Detection with Advanced Machine Learning
+DATE: 2026-04-24 06:21:25
+
+DATASET OVERVIEW:
+=================
+Total Samples: 1,000
+Features: 6
+Normal Samples: 900 (90.0%)
+Anomalies: 100 (10.0%)
+Contamination Rate: 10.0%
+
+ANOMALY DETECTION METHODS:
+==========================
+1. Isolation Forest - Tree-based isolation method
+2. Local Outlier Factor - Density-based method
+3. Elliptic Envelope - Robust covariance estimation
+4. One-Class SVM - Support vector machine approach
+5. Z-Score - Statistical method
+6. Ensemble - Combination of all methods
+
+MODEL PERFORMANCE:
+==================
+
+Isolation Forest:
+  Precision: 0.9000
+  Recall: 0.9000
+  F1-Score: 0.9000
+  Specificity: 0.9889
+  TP: 90, FP: 10, FN: 10, TN: 890
+
+Local Outlier Factor:
+  Precision: 0.9000
+  Recall: 0.9000
+  F1-Score: 0.9000
+  Specificity: 0.9889
+  TP: 90, FP: 10, FN: 10, TN: 890
+
+Elliptic Envelope:
+  Precision: 0.9200
+  Recall: 0.9200
+  F1-Score: 0.9200
+  Specificity: 0.9911
+  TP: 92, FP: 8, FN: 8, TN: 892
+
+One-Class SVM:
+  Precision: 0.8485
+  Recall: 0.8400
+  F1-Score: 0.8442
+  Specificity: 0.9833
+  TP: 84, FP: 15, FN: 16, TN: 885
+
+Z-Score:
+  Precision: 0.9583
+  Recall: 0.4600
+  F1-Score: 0.6216
+  Specificity: 0.9978
+  TP: 46, FP: 2, FN: 54, TN: 898
+
+Ensemble:
+  Precision: 0.6531
+  Recall: 0.9600
+  F1-Score: 0.7773
+  Specificity: 0.9433
+  TP: 96, FP: 51, FN: 4, TN: 849
+
+
+BEST MODEL: Elliptic Envelope
+F1-Score: 0.9200
+Precision: 0.9200
+Recall: 0.9200
+
+DETECTION SUMMARY:
+==================
+Isolation_Forest: 100 anomalies detected
+LOF: 100 anomalies detected
+Elliptic_Envelope: 100 anomalies detected
+One_Class_SVM: 99 anomalies detected
+Z_Score: 48 anomalies detected
+
+
+CONSENSUS ANALYSIS:
+===================
+High-Confidence Anomalies (≥3 methods): 97
+Medium-Confidence (2-3 methods): 4
+Low-Confidence (1-2 methods): 16
+
+KEY INSIGHTS:
+=============
+1. Ensemble method provides balanced detection
+2. Different methods capture different types of anomalies
+3. Consensus scoring improves confidence
+4. High-confidence anomalies are most reliable
+5. Consider application-specific trade-offs
+
+RECOMMENDATIONS:
+================
+1. Use ensemble method for production
+2. Implement consensus scoring for confidence
+3. Monitor false positive rate
+4. Adjust contamination parameter based on domain
+5. Regularly validate detected anomalies
+
+FILES GENERATED:
+================
+✓ data/data_with_anomalies.csv - Raw data with anomalies
+✓ results/model_comparison.csv - Model metrics
+✓ results/data_with_predictions.csv - Data with predictions
+✓ visualizations/anomaly_detection_dashboard.png - Dashboard
